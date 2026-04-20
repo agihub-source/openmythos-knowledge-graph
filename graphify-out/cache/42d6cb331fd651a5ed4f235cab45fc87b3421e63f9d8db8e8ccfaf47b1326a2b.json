@@ -1,0 +1,1 @@
+{"nodes": [{"id": "variants_example", "label": "variants_example.py", "file_type": "code", "source_file": "variants_example.py", "source_location": "L1"}], "edges": [{"source": "variants_example", "target": "open_mythos", "relation": "imports_from", "confidence": "EXTRACTED", "source_file": "variants_example.py", "source_location": "L1", "weight": 1.0}]}

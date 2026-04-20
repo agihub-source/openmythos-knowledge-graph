@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>OpenMythos Knowledge Graph</title>
+    <script src="https://cdn.jsdelivr.net/npm/@aspect-build/aspect-graph@latest/dist/aspect-graph.js"></script>
+    <style>
+        body { margin: 0; background: #0d1117; }
+        #graph { width: 100vw; height: 100vh; }
+    </style>
+</head>
+<body>
+    <div id="graph"></div>
+    <script>
+        fetch('graph.json')
+            .then(r => r.json())
+            .then(data => {
+                const graph = new AspectGraph(document.getElementById('graph'), data);
+                graph.render();
+            });
+    </script>
+</body>
+</html>
